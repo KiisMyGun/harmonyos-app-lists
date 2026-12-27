@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-26",
+ "generatedAt": "2026-12-27",
  "results": [
   {
    "name": "车祸模拟器2",
@@ -610,8 +610,8 @@
      "pkgName": "com.zykeji.kxtq.huawei",
      "appId": "C6917568155867117123",
      "developerName": "沈阳纵艺科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6d9212be085f499aa9f659c623cc4f16.webp",
-     "version": "1.6.6.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/ee5eb7dc47ed4ade9b36a7e2e25316fb.webp",
+     "version": "1.6.7.0"
     }
    ],
    "confirmations": [

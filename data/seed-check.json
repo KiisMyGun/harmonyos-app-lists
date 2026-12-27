@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-26",
+ "generatedAt": "2026-12-27",
  "results": [
   {
    "seed": "华为浏览器",
@@ -358,8 +358,8 @@
      "pkgName": "com.vip.hosapp",
      "appId": "C5765880207853897799",
      "developerName": "广州唯品会电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fef1c2c76b764392ae2856a2c28b158d.webp",
-     "version": "9.5.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6b450ead49d749b48344f768c64f928d.webp",
+     "version": "9.5.5"
     }
    ],
    "confirmations": [
@@ -624,8 +624,8 @@
      "pkgName": "com.baidu.baiduapp",
      "appId": "C5765880207855276403",
      "developerName": "百度在线网络技术（北京）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/1d2003d8b5a24116972346c371d49e4b.webp",
-     "version": "15.88.0.10"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e1c4f85496294e80977f54b6ac9e4419.webp",
+     "version": "15.90.0.10"
     }
    ],
    "confirmations": [
@@ -1091,8 +1091,8 @@
      "pkgName": "com.tencent.qqlivepchm",
      "appId": "C5765880207855998795",
      "developerName": "腾讯科技（北京）有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/1a5e1d33b354497688a2f3f4dca54174.png",
-     "version": "1.5.14"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/pc/92b8c5ae07a947cbb8feea43592bae56.png",
+     "version": "1.5.15"
     }
    ],
    "confirmations": [
@@ -1945,8 +1945,8 @@
      "pkgName": "com.sogou.input",
      "appId": "C5765880207855275657",
      "developerName": "北京搜狗科技发展有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/7f8cc6be23584fbd8ee62297b1dac753.webp",
-     "version": "3.7.4"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/3bd7c405b3264072af6d84e1023b3499.webp",
+     "version": "3.7.5"
     }
    ],
    "confirmations": [
@@ -2270,8 +2270,8 @@
      "pkgName": "com.tmall.tmall4hmos",
      "appId": "C5765880207855081457",
      "developerName": "浙江天猫网络有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/fc01aa950eed4820b68b8a30a5ad712d.webp",
-     "version": "15.96.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/bb7f15508fd140128851ca9883639f03.webp",
+     "version": "15.97.2"
     }
    ],
    "confirmations": [
@@ -4102,8 +4102,8 @@
      "pkgName": "com.wudaokou.hippo_hmos",
      "appId": "C5765880207854007479",
      "developerName": "上海盒礼网络技术服务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/62035c6421134ef0ae060c7299af16e2.webp",
-     "version": "8.15.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/6647094bb3534a818173861b1c5a9cb0.webp",
+     "version": "8.15.6.0"
     }
    ],
    "confirmations": [
@@ -4655,8 +4655,8 @@
      "pkgName": "com.catssh.zhisibi",
      "appId": "C6917618969542252973",
      "developerName": "张世博",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/2db81ce46e084ea5ac11a50db6812a41.webp",
-     "version": "1.5.29"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/8ae67ae285634a83b7a3fc8fc9f322bc.webp",
+     "version": "1.5.37"
     }
    ],
    "confirmations": [
