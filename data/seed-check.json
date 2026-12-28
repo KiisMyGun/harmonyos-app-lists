@@ -1,6 +1,6 @@
 {
  "interface": "vcck-search+ag-appinfo",
- "generatedAt": "2026-12-27",
+ "generatedAt": "2026-12-28",
  "results": [
   {
    "seed": "华为浏览器",
@@ -221,8 +221,8 @@
      "pkgName": "com.alipay.mobile.client",
      "appId": "C5765880207853300119",
      "developerName": "支付宝（杭州）数字服务技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/0f8b04a7a05040dd9c5f0675c84e07d3.webp",
-     "version": "12.12.68.5000"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/e3cbb02e70384cd99a7d3bcbc0a11f86.webp",
+     "version": "12.12.70.5000"
     },
     {
      "name": "支付宝",
@@ -298,8 +298,8 @@
      "pkgName": "com.xunmeng.pinduoduo.hos",
      "appId": "C5765880207855421353",
      "developerName": "上海寻梦信息技术有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f6243dc97f6d40b9a5c1e2bd4abbbb75.webp",
-     "version": "8.37.0"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/b3594abca68141c3997d37d86182f00a.webp",
+     "version": "8.38.0"
     }
    ],
    "confirmations": [
@@ -594,8 +594,8 @@
      "pkgName": "yylx.danmaku.bili",
      "appId": "C5765880207853448221",
      "developerName": "上海宽娱数码科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/895c82a7c917431285e68124496002df.webp",
-     "version": "9.24.2"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/67212e6a89fc4b1192d4b06246c2ac5f.webp",
+     "version": "9.24.3"
     }
    ],
    "confirmations": [
@@ -3496,8 +3496,8 @@
      "pkgName": "com.suning.ebuy.hos",
      "appId": "C5765880207854634971",
      "developerName": "深圳市云网万店电子商务有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/adc53b68823b4519b1545666283f17bb.webp",
-     "version": "1.3.4"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/f38bcfc7ebef4ef782f688fb6666392a.webp",
+     "version": "1.3.5"
     }
    ],
    "confirmations": [
@@ -4428,8 +4428,8 @@
      "pkgName": "com.gotokeep.hm.keep",
      "appId": "C5765880207854347631",
      "developerName": "北京卡路里科技有限公司",
-     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/47d922f22229418d96ab4f8dd42696ed.webp",
-     "version": "9.1.10"
+     "iconUrl": "https://appimg-drcn.dbankcdn.com/application/icon144/phone/144ee11e8a8042fdb04f3ae7fc014a57.webp",
+     "version": "9.1.11"
     },
     {
      "name": "Keep",
